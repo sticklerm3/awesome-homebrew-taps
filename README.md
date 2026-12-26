@@ -31,6 +31,7 @@
 
 ## Cask Taps
 
+* [haidood/chroma-audio](https://github.com/haidood/homebrew-chroma-audio) - Official Homebrew Cask tap for Universal macOS AUv2 and VST3 audio plugins (Apple Silicon and Intel), including permanently free ChromaWidener.
 * [sticklerm3/pourhouse](https://github.com/sticklerm3/homebrew-pourhouse) - Casks for freeware apps made by Howard Oakley at [EclecticLight.co](https://EclecticLight.co)
 
 ## External Commands
